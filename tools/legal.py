@@ -11,6 +11,7 @@ UI = {
         "home": "Startseite", "updated": "Stand",
         "imprint": "Impressum", "privacy": "Datenschutz", "a11y": "Barrierefreiheit",
         "a11y_btn": "Barrierefreiheit", "a11y_title": "Darstellung anpassen", "a11y_size": "Textgröße",
+        "a11y_focus": "Fokus-Modus", "a11y_focus_d": "Weniger Bilder, ruhiges Lesen",
         "a11y_contrast": "Hoher Kontrast", "a11y_contrast_d": "Dunkler Text auf hellem Grund",
         "a11y_gray": "Graustufen", "a11y_gray_d": "Hilft bei Farbsehschwäche",
         "a11y_read": "Lesefreundlich", "a11y_read_d": "Schlichte Schrift, mehr Abstand",
@@ -28,6 +29,7 @@ UI = {
         "home": "Home", "updated": "Last updated",
         "imprint": "Imprint", "privacy": "Privacy", "a11y": "Accessibility",
         "a11y_btn": "Accessibility", "a11y_title": "Adjust display", "a11y_size": "Text size",
+        "a11y_focus": "Focus mode", "a11y_focus_d": "Fewer images, calm reading",
         "a11y_contrast": "High contrast", "a11y_contrast_d": "Dark text on a light background",
         "a11y_gray": "Greyscale", "a11y_gray_d": "Helps with colour blindness",
         "a11y_read": "Easy reading", "a11y_read_d": "Plain font, more spacing",
@@ -82,7 +84,7 @@ PRIVACY = {
         ("9. Links zu anderen Diensten", [
             "Auf dieser Website gibt es Links zu Instagram, Google Maps und WhatsApp. Es handelt sich um einfache Links: Erst wenn du sie anklickst, wird eine Verbindung zum jeweiligen Anbieter hergestellt. Ab dann gelten dessen Datenschutzbestimmungen."]),
         ("10. Speicherung im Browser", [
-            "Wenn du die Einstellungen zur Barrierefreiheit nutzt (z. B. Textgröße oder Kontrast), werden diese im lokalen Speicher deines Browsers (localStorage) abgelegt, damit sie beim nächsten Besuch erhalten bleiben. Diese Daten verlassen dein Gerät nicht und werden nicht an mich übertragen.",
+            "Wenn du die Einstellungen zur Barrierefreiheit nutzt (z. B. Textgröße, Kontrast oder Fokus-Modus), werden diese im lokalen Speicher deines Browsers (localStorage) abgelegt, damit sie beim nächsten Besuch erhalten bleiben. Diese Daten verlassen dein Gerät nicht und werden nicht an mich übertragen.",
             "Die Speicherung ist für diese von dir gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über die Schaltfläche „Zurücksetzen“ oder in deinen Browsereinstellungen löschen."]),
         ("11. Speicherdauer", [
             "Ich speichere personenbezogene Daten nur so lange, wie es für den jeweiligen Zweck nötig ist. Anfragen, aus denen keine Zusammenarbeit entsteht, lösche ich spätestens zwölf Monate nach dem letzten Kontakt. Gesetzliche Aufbewahrungspflichten bleiben unberührt."]),
@@ -136,7 +138,7 @@ PRIVACY = {
         ("9. Links to other services", [
             "This website links to Instagram, Google Maps and WhatsApp. These are plain links: a connection to the provider is only made when you click them, and from then on their privacy policies apply."]),
         ("10. Storage in your browser", [
-            "If you use the accessibility settings (e.g. text size or contrast), they are saved in your browser's local storage so they are kept for your next visit. This data never leaves your device and is not sent to me.",
+            "If you use the accessibility settings (e.g. text size, contrast or focus mode), they are saved in your browser's local storage so they are kept for your next visit. This data never leaves your device and is not sent to me.",
             "Storing it is strictly necessary for this function you requested (Section 25(2) no. 2 TDDDG). You can delete it at any time with the “Reset” button or in your browser settings."]),
         ("11. Retention", [
             "I keep personal data only as long as needed for the purpose. Enquiries that do not lead to working together are deleted no later than twelve months after the last contact. Statutory retention obligations remain unaffected."]),
@@ -196,7 +198,7 @@ A11Y = {
             "<li>Die Einstellung „Bewegung reduzieren“ deines Geräts wird berücksichtigt</li>"
             "<li>Deutsch und Englisch, einfache und direkte Sprache</li></ul>"]),
         ("Darstellung anpassen", [
-            "Über die Schaltfläche <strong>Aa</strong> oben rechts kannst du die Textgröße ändern, einen hohen Kontrast oder Graustufen einschalten, eine lesefreundliche Schrift mit mehr Abstand wählen, alle Links unterstreichen und Animationen ausschalten. Die Einstellungen werden nur in deinem Browser gespeichert."]),
+            "Über die Schaltfläche <strong>Aa</strong> oben rechts kannst du den Fokus-Modus einschalten (weniger Bilder, ruhige Leseansicht), die Textgröße ändern, einen hohen Kontrast oder Graustufen einschalten, eine lesefreundliche Schrift mit mehr Abstand wählen, alle Links unterstreichen und Animationen ausschalten. Die Einstellungen werden nur in deinem Browser gespeichert."]),
         ("Bekannte Einschränkungen", [
             "Verlinkte externe Dienste (Instagram, WhatsApp, Google Maps, PayPal) liegen nicht in meinem Einflussbereich und sind möglicherweise nicht vollständig barrierefrei.",
             "Der Klangraum befindet sich in einem Altbau. <span class=\"todo\">Mit Jadranka klären: Etage, Aufzug, Stufen – und hier ehrlich beschreiben.</span>"]),
@@ -218,7 +220,7 @@ A11Y = {
             "<li>Your device's “reduce motion” setting is respected</li>"
             "<li>German and English, plain and direct language</li></ul>"]),
         ("Adjust the display", [
-            "Use the <strong>Aa</strong> button at the top right to change text size, switch on high contrast or greyscale, choose an easy-reading font with more spacing, underline all links and turn off animations. Settings are stored in your browser only."]),
+            "Use the <strong>Aa</strong> button at the top right to switch on focus mode (fewer images, calm reading view), change text size, switch on high contrast or greyscale, choose an easy-reading font with more spacing, underline all links and turn off animations. Settings are stored in your browser only."]),
         ("Known limitations", [
             "Linked external services (Instagram, WhatsApp, Google Maps, PayPal) are outside my control and may not be fully accessible.",
             "The sound room is in an older building. <span class=\"todo\">Check with Jadranka: floor, lift, steps – and describe honestly here.</span>"]),

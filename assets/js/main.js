@@ -16,7 +16,7 @@
   }
 
   // Accessibility settings, stored only in this browser (localStorage key "bk-a11y").
-  var KEY = 'bk-a11y', FLAGS = ['contrast', 'gray', 'read', 'links', 'motion'];
+  var KEY = 'bk-a11y', FLAGS = ['focus', 'contrast', 'gray', 'read', 'links', 'motion'];
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
   var state = load();

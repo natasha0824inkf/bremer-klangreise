@@ -8,7 +8,7 @@ from legal import UI, PRIVACY, IMPRINT, A11Y
 from blog import POSTS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "5"  # cache-busting for css/js
+V = "6"  # cache-busting for css/js
 
 THEMES = {
     "warm": {"name": "Warm", "desc": "Die vertrauten Canva-Farben (Rost, Pfirsich, Creme), aufgeräumt und schneller.", "hero": "split"},
@@ -88,7 +88,7 @@ def a11y_panel(u):
     toggles = "".join(f'''
       <div class="a11y-row"><span><strong>{e(u["a11y_" + k])}</strong><small>{e(u["a11y_" + k + "_d"])}</small></span>
         <button class="a11y-switch" type="button" role="switch" aria-checked="false" data-a11y="{k}" aria-label="{e(u["a11y_" + k])}"></button></div>'''
-                      for k in ("contrast", "gray", "read", "links", "motion"))
+                      for k in ("focus", "contrast", "gray", "read", "links", "motion"))
     sizes = "".join(f'<button type="button" class="a11y-size s-{s}" data-fs="{s}" aria-pressed="{str(s == "md").lower()}" title="{e(u[s])}" aria-label="{e(u[s])}">A</button>'
                     for s in ("sm", "md", "lg", "xl"))
     return f'''<div class="a11y">
@@ -104,7 +104,7 @@ def a11y_panel(u):
 
 
 A11Y_BOOT = ("<script>try{var s=JSON.parse(localStorage.getItem('bk-a11y')||'{}'),d=document.documentElement;"
-             "if(s.fs)d.setAttribute('data-fs',s.fs);['contrast','gray','read','links','motion'].forEach(function(k){if(s[k])d.classList.add('a11y-'+k)})}catch(x){}</script>")
+             "if(s.fs)d.setAttribute('data-fs',s.fs);['focus','contrast','gray','read','links','motion'].forEach(function(k){if(s[k])d.classList.add('a11y-'+k)})}catch(x){}</script>")
 
 
 def shell(theme, lang, path, alt, title, desc, body, extra_ld="", og_type="website", og_img="klangraum-bremen", preload=None, is_home=False):

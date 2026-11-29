@@ -48,7 +48,7 @@ Edit the files in `tools/`, then run `python3 tools/build.py`.
 
 ## Accessibility
 
-- "Aa" panel in the header (like the Didina site): text size (4 steps), high contrast, greyscale, easy-reading font, highlight links, reduce motion, reset
+- "Aa" panel in the header (like the Didina site): focus mode, text size (4 steps), high contrast, greyscale (colour blindness), easy-reading font, highlight links, reduce motion, reset
 - Settings are applied before first paint (no flicker) and saved in `localStorage` (`bk-a11y`) only
 - Skip link, visible focus, semantic headings, alt texts, keyboard and Escape support, `prefers-reduced-motion`
 - Voluntary accessibility statement (BFSG does not apply to micro-enterprises)
@@ -94,6 +94,27 @@ Goal: grow the business, so the site should rank for every service and nearby ar
 6. **Local listings & backlinks**: Hansefit partner page, Cylex, Yelp, gelbeseiten, Bremen wellness/yoga directories, Martinsclub-type partners
 7. **EN pages** for internationals in Bremen; optionally **SR/BKS** for the ex-YU community
 8. Core Web Vitals: already fast (static, self-hosted fonts, webp, no tracking)
+
+## Trust checklist for German clients
+
+German visitors check for seriousness before they book. Status:
+
+| | Item | Status |
+|---|---|---|
+| ✅ | Impressum, Datenschutz, Barrierefreiheit reachable from every page | done |
+| ✅ | Clear prices incl. "Endpreise", payment & cancellation terms | done |
+| ✅ | Full address, phone, map link, response promise | done |
+| ✅ | No cookies, no tracking, no Google Fonts → no cookie banner needed | done |
+| ✅ | No healing promises (HWG), disclaimer in footer and FAQ | done |
+| ✅ | Fast, mobile-friendly, accessible | done |
+| ⏳ | **Own domain + email** (`bremer-klangreise.de`, `info@…`) – a Gmail address looks private/unofficial to many Germans | needs decision |
+| ⏳ | **Real, professional photos** of Jadranka and the room; remove stock photos | needs photos |
+| ⏳ | **Qualifications** with names: NLP Practitioner/Master (institute, year), Klangschalen training (e.g. Peter Hess), memberships | needs info |
+| ⏳ | **Reviews**: Google Business Profile reviews (count + stars), full first names, date | ask clients |
+| ⏳ | **Widerrufsbelehrung** for sessions booked online/by phone (14-day withdrawal right for consumers) + short AGB | needs legal check |
+| ⏳ | Hansefit partner logo/link (official), Gutscheine (vouchers – very popular in DE) | optional |
+| ⏳ | Studio info: floor, steps, how to get there by tram/bus, parking | needs info |
+| ⏳ | Rechnung on request, VAT status shown in Impressum | needs info |
 
 ## Open points (to confirm with Jadranka)
 
