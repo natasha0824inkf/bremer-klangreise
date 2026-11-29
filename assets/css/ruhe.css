@@ -1,0 +1,28 @@
+/* Ruhe – light, airy, sage & sand */
+@font-face { font-family: "Cormorant Garamond"; src: url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url(../fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url(../fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../fonts/jost-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../fonts/jost-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+:root { --bg: #f7f4ee; --surface: #ffffff; --text: #2f3a33; --muted: #6b766e; --accent: #5f7a63; --accent-2: #d9c9ad; --line: rgba(47,58,51,.12);
+  --font-display: "Cormorant Garamond", Georgia, serif; --font-body: "Jost", system-ui, sans-serif; --radius: 4px; }
+h1, h2, h3 { font-weight: 500; }
+h2 { font-size: clamp(2.2rem, 4.5vw, 3.3rem); }
+.hero.center { text-align: center; padding-bottom: 0; }
+.hero.center .hero-text { max-width: 860px; margin: 0 auto; padding: 0 var(--gutter); }
+.hero.center h1 { font-size: clamp(3.4rem, 9vw, 6.4rem); color: var(--text); }
+.hero.center .tagline { color: var(--accent); }
+.hero.center .lead { margin: 0 auto; }
+.hero.center .actions, .hero.center .facts { justify-content: center; }
+.hero-media.wide { max-width: var(--max); margin: 56px auto 0; padding: 0 var(--gutter); }
+.hero-media.wide img { width: 100%; aspect-ratio: 21/9; object-fit: cover; border-radius: var(--radius); }
+.btn { border-radius: 2px; letter-spacing: .04em; }
+.offer { border: 0; box-shadow: 0 1px 0 var(--line); }
+.portrait img { border-radius: var(--radius); }
+.steps li { border-top-width: 1px; }
+.help { background: transparent; border: 0; border-left: 1px solid var(--accent); border-radius: 0; padding: 0 0 0 32px; }
+.checks li::before { background: transparent; box-shadow: inset 0 0 0 1px var(--accent); }
+.affirm::after { background: rgba(40, 55, 45, .35); }
+.review { background: transparent; border: 0; border-top: 1px solid var(--accent); border-radius: 0; padding: 24px 0 0; }
+.review blockquote { font-size: 1.35rem; font-style: italic; }
+.contact-form { border: 0; }

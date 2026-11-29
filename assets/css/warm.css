@@ -1,0 +1,18 @@
+/* Warm – the Canva palette, refined */
+@font-face { font-family: "Fraunces"; src: url(../fonts/fraunces-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url(../fonts/fraunces-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url(../fonts/dm-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url(../fonts/dm-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+:root { --bg: #fcf4ea; --surface: #fffaf4; --text: #3d2219; --muted: #85594b; --accent: #b9472b; --accent-2: #eea898; --line: rgba(185,71,43,.16);
+  --font-display: "Fraunces", Georgia, serif; --font-body: "DM Sans", system-ui, sans-serif; }
+.hero.split { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; min-height: calc(100vh - 110px); }
+.hero.split .hero-text { padding: clamp(40px, 7vw, 96px) var(--gutter) clamp(40px, 6vw, 72px) max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); align-self: center; }
+.hero.split .hero-media { background: var(--accent-2); display: grid; place-items: end center; padding: 48px 8% 0; }
+.arch { width: min(100%, 520px); border-radius: 999px 999px 0 0; overflow: hidden; }
+.arch img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+.affirm::after { background: rgba(120, 40, 20, .38); }
+.reviews { max-width: none; background: var(--accent); color: #fff; }
+.reviews > * { max-width: calc(var(--max) - 2 * var(--gutter)); margin-left: auto; margin-right: auto; }
+.reviews .review { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: #fff; }
+.reviews .review figcaption { color: #ffd9cd; }
+@media (max-width: 900px) { .hero.split { grid-template-columns: 1fr; min-height: 0; } .hero.split .hero-media { padding-top: 32px; } }
