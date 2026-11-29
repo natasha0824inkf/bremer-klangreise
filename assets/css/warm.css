@@ -8,11 +8,12 @@
 .hero.split { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; min-height: calc(100vh - 110px); }
 .hero.split .hero-text { padding: clamp(40px, 7vw, 96px) var(--gutter) clamp(40px, 6vw, 72px) max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); align-self: center; }
 .hero.split .hero-media { background: var(--accent-2); display: grid; place-items: end center; padding: 48px 8% 0; }
-.arch { width: min(100%, 520px); border-radius: 999px 999px 0 0; overflow: hidden; }
+.arch picture { border-radius: 999px 999px 0 0; overflow: hidden; }
+.arch { width: min(100%, 520px); }
 .arch img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
 .affirm::after { background: rgba(120, 40, 20, .38); }
 .reviews { max-width: none; background: var(--accent); color: #fff; }
 .reviews > * { max-width: calc(var(--max) - 2 * var(--gutter)); margin-left: auto; margin-right: auto; }
-.reviews .review { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: #fff; }
-.reviews .review figcaption { color: #ffd9cd; }
+.reviews h2 { color: #ffe3d8; }
+.reviews .quote figcaption { color: #ffd9cd; }
 @media (max-width: 900px) { .hero.split { grid-template-columns: 1fr; min-height: 0; } .hero.split .hero-media { padding-top: 32px; } }

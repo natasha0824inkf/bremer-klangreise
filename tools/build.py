@@ -56,31 +56,31 @@ def page(theme, lang):
 
     hero_img = pic("klangraum-bremen", "Klangraum der Bremer Klangreise in Bremen-Schwachhausen mit Matten und Klangschalen" if lang == "de" else "Bremer Klangreise sound room in Bremen with mats and singing bowls", up, "hero-img", True, "(min-width: 900px) 50vw, 100vw")
     hero_inner = f'''
-      <p class="eyebrow">{e(t["eyebrow"])}</p>
       <h1>{e(t["h1"])}<span class="tagline">{e(t["tagline"])}</span></h1>
       <p class="lead">{e(t["hero_text"])}</p>
-      <div class="actions"><a class="btn" href="#kontakt">{e(t["cta"])}</a><a class="btn ghost" href="#angebote">{e(t["hero_cta2"])}</a></div>
-      <ul class="facts">{"".join(f"<li>{e(x)}</li>" for x in t["facts"])}</ul>'''
+      <p class="hero-cta"><a class="btn" href="#kontakt">{e(t["cta"])}</a>
+        <span class="or">{e(t["hero_or"])} <a href="https://wa.me/{B["phone"].lstrip("+")}" target="_blank" rel="noopener">WhatsApp</a></span></p>'''
     if th["hero"] == "split":
-        hero = f'<section class="hero split"><div class="hero-text">{hero_inner}</div><div class="hero-media"><div class="arch">{hero_img}</div></div></section>'
+        hero = f'<section class="hero split"><div class="hero-text">{hero_inner}</div><div class="hero-media"><figure class="arch">{hero_img}<figcaption>{e(t["hero_caption"])}</figcaption></figure></div></section>'
     elif th["hero"] == "center":
         hero = f'<section class="hero center"><div class="hero-text">{hero_inner}</div><div class="hero-media wide">{pic("klangreise-gruppe", "Gruppen-Klangreise mit Klangschalen" if lang == "de" else "Group sound journey with singing bowls", up, "", True)}</div></section>'
     else:
         hero = f'<section class="hero full">{pic("klangschale-sitzung", "Klangschalen-Sitzung" if lang == "de" else "Singing bowl session", up, "hero-bg", True)}<div class="hero-text">{hero_inner}</div></section>'
 
     offers = "".join(f'''
-      <article class="offer" id="{o["id"]}">
-        {pic(o["img"], o["title"], up, "offer-img", sizes="(min-width: 900px) 25vw, 100vw")}
-        <div class="offer-body">
+      <article class="row" id="{o["id"]}">
+        <div class="what">
           <h3>{e(o["title"])}</h3>
           <p>{e(o["lead"])}</p>
-          <ul>{"".join(f"<li>{e(p)}</li>" for p in o["points"])}</ul>
-          <p class="price"><strong>{e(o["price"])}</strong><span>{e(o["price_note"])}</span></p>
+          <p class="meta">{" · ".join(e(p) for p in o["points"])}</p>
         </div>
+        <p class="cost"><strong>{e(o["price"])}</strong><span>{e(o["price_note"])}</span></p>
       </article>''' for o in t["offers"])
 
-    steps = "".join(f'<li><span class="num">{i}</span><h3>{e(h)}</h3><p>{e(p)}</p></li>' for i, (h, p) in enumerate(t["steps"], 1))
-    reviews = "".join(f'<figure class="review"><blockquote>„{e(r)}“</blockquote><figcaption>— {e(a)}</figcaption></figure>' for r, a in t["reviews"])
+    steps = "".join(f'<li><span class="time">{e(tm)}</span><div><h3>{e(h)}</h3><p>{e(p)}</p></div></li>' for tm, (h, p) in zip(t["step_times"], t["steps"]))
+    (r1, a1), (r2, a2) = t["reviews"]
+    reviews = (f'<figure class="quote big"><blockquote>{e(r1)}</blockquote><figcaption>{e(a1)}</figcaption></figure>'
+               f'<figure class="quote small"><blockquote>{e(r2)}</blockquote><figcaption>{e(a2)}</figcaption></figure>')
     faq = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in t["faq"])
     interests = "".join(f'<option>{e(x)}</option>' for x in f["interests"])
 
@@ -104,8 +104,8 @@ def page(theme, lang):
 <meta property="og:url" content="{here}">
 <meta name="geo.region" content="DE-HB"><meta name="geo.placename" content="Bremen">
 <link rel="preload" href="{up}assets/img/klangraum-bremen.webp" as="image" type="image/webp">
-<link rel="stylesheet" href="{up}assets/css/base.css?v=1">
-<link rel="stylesheet" href="{up}assets/css/{theme}.css?v=1">
+<link rel="stylesheet" href="{up}assets/css/base.css?v=2">
+<link rel="stylesheet" href="{up}assets/css/{theme}.css?v=2">
 {jsonld(t, here)}
 </head>
 <body class="theme-{theme}">
@@ -124,19 +124,20 @@ def page(theme, lang):
 <main id="main">
 {hero}
 <section class="intro">
-  <div class="intro-text">
-    <h2>{e(t["intro_h"])}</h2>
-    {"".join(f"<p>{e(p)}</p>" for p in t["intro"])}
-  </div>
-  <div class="help">
-    <h3>{e(t["help_h"])}</h3>
-    <ul class="checks">{"".join(f"<li>{e(x)}</li>" for x in t["help"])}</ul>
+  <h2>{e(t["intro_h"])}</h2>
+  <div class="intro-cols">
+    <div class="intro-text">{"".join(f"<p>{e(p)}</p>" for p in t["intro"])}</div>
+    <div class="help">
+      <p class="help-h">{e(t["help_h"])}</p>
+      <ul>{"".join(f"<li>{e(x)}</li>" for x in t["help"])}</ul>
+    </div>
   </div>
 </section>
 
 <section class="offers" id="angebote">
-  <div class="section-head"><h2>{e(t["offers_h"])}</h2><p>{e(t["offers_sub"])}</p></div>
-  <div class="offer-grid">{offers}</div>
+  <h2>{e(t["offers_h"])}</h2>
+  <div class="pricelist">{offers}</div>
+  <p class="vat">{e(t["offers_sub"])}</p>
   <div class="notes">
     <p class="hansefit">{t["hansefit"]}</p>
     <details class="terms"><summary>{e(t["terms_h"])}</summary><p>{e(t["terms"])}</p></details>
@@ -160,12 +161,13 @@ def page(theme, lang):
 
 <section class="steps" id="ablauf">
   <h2>{e(t["steps_h"])}</h2>
+  <p class="steps-lead">{e(t["steps_lead"])}</p>
   <ol>{steps}</ol>
 </section>
 
 <section class="reviews" id="stimmen">
   <h2>{e(t["reviews_h"])}</h2>
-  <div class="review-grid">{reviews}</div>
+  <div class="quotes">{reviews}</div>
 </section>
 
 <section class="faq" id="faq">
@@ -207,7 +209,7 @@ def page(theme, lang):
   <p class="small">{e(t["footer_note"])}</p>
   <p class="small"><a href="{up}impressum.html">{e(t["imprint"])}</a> · <a href="{priv}">{e(t["privacy"])}</a> · <a href="{ol}">{oname}</a></p>
 </footer>
-<script src="{up}assets/js/main.js?v=1" defer></script>
+<script src="{up}assets/js/main.js?v=2" defer></script>
 </body>
 </html>
 '''
@@ -220,7 +222,7 @@ def picker():
     return f'''<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bremer Klangreise – Entwürfe</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="assets/css/picker.css?v=1"></head>
+<link rel="stylesheet" href="assets/css/picker.css?v=2"></head>
 <body><main>
 <h1>Bremer Klangreise <small>Website-Entwürfe</small></h1>
 <p>Drei Richtungen mit denselben Inhalten. Jede Variante gibt es auf Deutsch und Englisch (Umschalter oben rechts).</p>
@@ -238,8 +240,8 @@ def legal(kind):
             if kind == "impressum" else
             '''<p class="todo">Platzhalter – Datenschutzerklärung wird vor dem Livegang erstellt (Hosting: GitHub Pages; Kontaktformular: FormSubmit; keine Cookies, kein Tracking, Schriften lokal eingebunden).</p>''')
     return f'''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} – Bremer Klangreise</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/css/picker.css?v=1"></head>
-<body><main><p><a href="index.html">← zurück</a></p><h1>{title}</h1>{body}</main><script src="assets/js/main.js?v=1" defer></script></body></html>
+<title>{title} – Bremer Klangreise</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/css/picker.css?v=2"></head>
+<body><main><p><a href="index.html">← zurück</a></p><h1>{title}</h1>{body}</main><script src="assets/js/main.js?v=2" defer></script></body></html>
 '''
 
 

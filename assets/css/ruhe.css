@@ -13,16 +13,12 @@ h2 { font-size: clamp(2.2rem, 4.5vw, 3.3rem); }
 .hero.center h1 { font-size: clamp(3.4rem, 9vw, 6.4rem); color: var(--text); }
 .hero.center .tagline { color: var(--accent); }
 .hero.center .lead { margin: 0 auto; }
-.hero.center .actions, .hero.center .facts { justify-content: center; }
+.hero.center .hero-cta { justify-content: center; }
 .hero-media.wide { max-width: var(--max); margin: 56px auto 0; padding: 0 var(--gutter); }
 .hero-media.wide img { width: 100%; aspect-ratio: 21/9; object-fit: cover; border-radius: var(--radius); }
 .btn { border-radius: 2px; letter-spacing: .04em; }
-.offer { border: 0; box-shadow: 0 1px 0 var(--line); }
 .portrait img { border-radius: var(--radius); }
-.steps li { border-top-width: 1px; }
-.help { background: transparent; border: 0; border-left: 1px solid var(--accent); border-radius: 0; padding: 0 0 0 32px; }
-.checks li::before { background: transparent; box-shadow: inset 0 0 0 1px var(--accent); }
 .affirm::after { background: rgba(40, 55, 45, .35); }
-.review { background: transparent; border: 0; border-top: 1px solid var(--accent); border-radius: 0; padding: 24px 0 0; }
-.review blockquote { font-size: 1.35rem; font-style: italic; }
 .contact-form { border: 0; }
+.quote blockquote { font-style: italic; }
+.pricelist { border-top-width: 1px; }

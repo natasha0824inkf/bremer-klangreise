@@ -5,17 +5,15 @@
 :root { --bg: #171a2b; --surface: #20243a; --text: #ece6da; --muted: #b3ad9f; --accent: #d4a65a; --accent-2: #8a6a3a; --on-accent: #1b1d2c; --line: rgba(236,230,218,.12);
   --font-display: "Marcellus", Georgia, serif; --font-body: "DM Sans", system-ui, sans-serif; }
 h1, h2, h3 { font-weight: 400; letter-spacing: .01em; }
-.tagline, .hi, .affirm p, .review blockquote { font-style: normal; }
+.tagline, .hi, .affirm p, .quote blockquote, .help-h { font-style: normal; }
 .hero.full { position: relative; min-height: calc(100vh - 110px); display: grid; align-items: end; padding: 0; overflow: hidden; }
 .hero-bg, .hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero.full::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23,26,43,.15) 0%, rgba(23,26,43,.55) 45%, rgba(23,26,43,.96) 100%); }
 .hero.full .hero-text { position: relative; z-index: 1; max-width: var(--max); width: 100%; margin: 0 auto; padding: 0 var(--gutter) clamp(48px, 8vw, 96px); }
 .hero.full h1 { color: var(--text); }
 .hero.full .tagline { color: var(--accent); }
-.hansefit { background: rgba(212,166,90,.12); }
-.checks li::before { background: var(--accent); box-shadow: inset 0 0 0 6px var(--surface); }
+.pricelist { border-top-color: var(--accent); }
 .site-header { background: color-mix(in srgb, var(--bg) 85%, transparent); }
 .affirm::after { background: rgba(23, 26, 43, .55); }
 .form-status { background: rgba(212,166,90,.15); }
 .contact-form input, .contact-form select, .contact-form textarea { background: var(--bg); }
-.offer, .review, .help { box-shadow: 0 0 0 1px rgba(212,166,90,.08), 0 20px 40px -24px rgba(0,0,0,.6); }

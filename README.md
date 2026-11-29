@@ -54,10 +54,26 @@ Edit `tools/content.py` or the templates in `tools/build.py`, then run `python3 
 **Activation (one-time):** set `form_action` in `tools/content.py` to `https://formsubmit.co/bremer.klangreise@gmail.com`, send one test message,
 Jadranka confirms the FormSubmit email, then replace the address with the random alias FormSubmit sends and rebuild.
 
+## SEO roadmap (after a design is chosen)
+
+Goal: grow the business, so the site should rank for every service and nearby area, not just the brand name.
+
+1. **Own domain** (e.g. `bremer-klangreise.de`) pointed at GitHub Pages; remove `noindex`, add `sitemap.xml`, `robots.txt`, `llms.txt`
+2. **One landing page per service** – each targets its own search phrase:
+   `/klangschalen-meditation-bremen/`, `/klangreise-bremen/`, `/nlp-coaching-bremen/`, `/klangschalenmassage-bremen/`,
+   `/firmen-workshops-bremen/` (Firmen, Schulen, Seniorenheime), `/online-coaching/`
+3. **Termine page** with `Event` structured data for group sessions (shows in Google event results)
+4. **Ratgeber/blog** answering real questions (e.g. "Was ist eine Klangreise?", "Klangschalen bei Stress", "NLP – was ist das?") – feeds Google, AI answers and Instagram
+5. **Google Business Profile**: same name/address/phone as the site, categories, photos, ask every client for a review
+6. **Local listings & backlinks**: Hansefit partner page, Cylex, Yelp, gelbeseiten, Bremen wellness/yoga directories, Martinsclub-type partners
+7. **EN pages** for internationals in Bremen; optionally **SR/BKS** for the ex-YU community
+8. Core Web Vitals: already fast (static, self-hosted fonts, webp, no tracking)
+
 ## Open points (to confirm with Jadranka)
 
 - Title: "Klangtherapeutin" (Instagram) vs. "Musiktherapeutin" (Canva)
-- Session languages (DE / EN / SR?)
+- Session languages (DE / EN / SR?) – the EN FAQ currently says DE/EN/SR
+- "Eine Stunde Klangreise" timeline (step texts and durations) is a draft – check it matches her sessions
 - Impressum details (Kleinunternehmer? USt-IdNr.)
 - Own photos for offers (several current images are stock photos from the Canva template)
 - Domain, e.g. `bremer-klangreise.de`
