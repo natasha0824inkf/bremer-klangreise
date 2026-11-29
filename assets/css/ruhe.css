@@ -21,3 +21,6 @@ h2 { font-size: clamp(2.2rem, 4.5vw, 3.3rem); }
 .contact-form { border: 0; }
 .quote blockquote { font-style: italic; }
 .pricelist { border-top-width: 1px; }
+
+/* Dark mode palette */
+html.a11y-dark { --bg: #141a15; --surface: #1b2320; --text: #e4ebe5; --muted: #8fa090; --accent: #7a9e7e; --accent-2: #2d3f30; --line: rgba(228,235,229,.1); color-scheme: dark; }

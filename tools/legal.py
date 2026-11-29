@@ -11,6 +11,7 @@ UI = {
         "home": "Startseite", "updated": "Stand",
         "imprint": "Impressum", "privacy": "Datenschutz", "a11y": "Barrierefreiheit",
         "a11y_btn": "Barrierefreiheit", "a11y_title": "Darstellung anpassen", "a11y_size": "Textgröße",
+        "a11y_dark": "Dunkelmodus", "a11y_dark_d": "Dunkles Farbschema",
         "a11y_focus": "Fokus-Modus", "a11y_focus_d": "Weniger Bilder, ruhiges Lesen",
         "a11y_contrast": "Hoher Kontrast", "a11y_contrast_d": "Dunkler Text auf hellem Grund",
         "a11y_gray": "Graustufen", "a11y_gray_d": "Hilft bei Farbsehschwäche",
@@ -29,6 +30,7 @@ UI = {
         "home": "Home", "updated": "Last updated",
         "imprint": "Imprint", "privacy": "Privacy", "a11y": "Accessibility",
         "a11y_btn": "Accessibility", "a11y_title": "Adjust display", "a11y_size": "Text size",
+        "a11y_dark": "Dark mode", "a11y_dark_d": "Dark colour scheme",
         "a11y_focus": "Focus mode", "a11y_focus_d": "Fewer images, calm reading",
         "a11y_contrast": "High contrast", "a11y_contrast_d": "Dark text on a light background",
         "a11y_gray": "Greyscale", "a11y_gray_d": "Helps with colour blindness",
@@ -54,7 +56,8 @@ PRIVACY = {
             "Eine Datenschutzbeauftragte ist gesetzlich nicht vorgeschrieben und daher nicht benannt."]),
         ("2. Das Wichtigste in Kürze", [
             "<ul><li>Diese Website setzt <strong>keine Cookies</strong> und verwendet <strong>kein Tracking</strong>, keine Analyse- und keine Werbedienste.</li>"
-            "<li>Es sind keine Social-Media-Plugins, Karten oder Videos eingebunden. Schriften werden lokal von dieser Website geladen, nicht von Google.</li>"
+            "<li>Es sind keine Social-Media-Plugins oder Videos eingebunden. Schriften werden lokal von dieser Website geladen, nicht von Google.</li>"
+            "<li>Eine Google-Maps-Karte wird <strong>nur auf ausdrückliche Anforderung</strong> (Klick auf »Karte laden«) eingebunden. Bis dahin wird keine Verbindung zu Google hergestellt.</li>"
             "<li>Personenbezogene Daten werden nur verarbeitet, wenn du selbst Kontakt aufnimmst, einen Termin buchst oder bezahlst.</li>"
             "<li>Deine Angaben werden nicht verkauft und nicht für Werbung genutzt.</li></ul>"]),
         ("3. Hosting über GitHub Pages", [
