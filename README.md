@@ -7,7 +7,7 @@ Replaces the Canva site at https://bremerklangreise.my.canva.site/.
 
 ## Mocks
 
-Three design directions with identical content, each in German and English:
+Three design directions with identical content. Each is a complete site in German and English:
 
 | Mock | Look | URL |
 |---|---|---|
@@ -15,24 +15,50 @@ Three design directions with identical content, each in German and English:
 | Ruhe | Sage & sand, minimal, centered | `/mocks/ruhe/` · `/mocks/ruhe/en/` |
 | Abendklang | Dark indigo & brass, full-bleed photo | `/mocks/abend/` · `/mocks/abend/en/` |
 
-All mocks are `noindex` until a direction is chosen and the site goes live on its own domain.
+Pages per mock (DE → EN):
+
+| Page | DE | EN |
+|---|---|---|
+| Home | `/` | `/en/` |
+| Blog | `/blog/` + 3 posts | `/en/blog/` + 3 posts |
+| Datenschutz | `/datenschutz/` | `/en/privacy/` |
+| Impressum | `/impressum/` | `/en/imprint/` |
+| Barrierefreiheit | `/barrierefreiheit/` | `/en/accessibility/` |
+
+All pages are `noindex` until a direction is chosen and the site goes live on its own domain.
 
 ## Structure
 
 ```
-index.html            Mock picker
-mocks/<theme>/        Generated pages (DE + en/)
-impressum.html        Placeholder – needs Jadranka's details
-datenschutz.html      Placeholder
-assets/css/           base.css (layout) + one file per theme
-assets/js/main.js     Mobile menu, bot-safe email links, form status
-assets/fonts/         Self-hosted fonts (no Google Fonts → GDPR-friendly)
-assets/img/           Optimized photos (webp + jpg)
-tools/content.py      All texts (DE/EN) and business data – edit here
-tools/build.py        Generates the pages: python3 tools/build.py
+index.html              Mock picker
+mocks/<theme>/          Generated pages (never edit by hand)
+assets/css/             base.css (layout, a11y, blog, legal) + one file per theme
+assets/js/main.js       Mobile menu, accessibility panel, bot-safe email links, form status
+assets/fonts/           Self-hosted fonts (no Google Fonts → GDPR-friendly)
+assets/img/             Optimized photos (webp + jpg), icons
+tools/content.py        Home page texts (DE/EN) and business data
+tools/legal.py          Datenschutz, Impressum, Barrierefreiheit + UI strings for subpages
+tools/blog.py           Blog posts (DE/EN)
+tools/build.py          Generator: python3 tools/build.py
 ```
 
-Edit `tools/content.py` or the templates in `tools/build.py`, then run `python3 tools/build.py`. Don't edit generated HTML by hand.
+Edit the files in `tools/`, then run `python3 tools/build.py`.
+
+**New blog post:** add an entry to `POSTS` in `tools/blog.py` (id, date, image, `de` and `en` with slug, title, desc, lead, body) and rebuild. It appears on the blog page, the home page teaser and in "Weitere Beiträge".
+
+## Accessibility
+
+- "Aa" panel in the header (like the Didina site): text size (4 steps), high contrast, greyscale, easy-reading font, highlight links, reduce motion, reset
+- Settings are applied before first paint (no flicker) and saved in `localStorage` (`bk-a11y`) only
+- Skip link, visible focus, semantic headings, alt texts, keyboard and Escape support, `prefers-reduced-motion`
+- Voluntary accessibility statement (BFSG does not apply to micro-enterprises)
+
+## Legal pages
+
+- **Datenschutz** (14 sections, DE/EN): GitHub Pages hosting, contact form (FormSubmit), Gmail, WhatsApp, online sessions, PayPal, sensitive data in coaching (Art. 9), external links, localStorage (§ 25 TDDDG), retention, rights, Bremen data protection authority
+- **Impressum**: § 5 DDG, § 18 MStV, VSBG, no-healing disclaimer, image credits
+- Placeholders are marked in yellow (`.todo`) on the pages
+- ⚠️ Drafted carefully, but not legal advice – have the final texts checked (lawyer or a generator such as eRecht24/IT-Recht Kanzlei) before go-live
 
 ## SEO / GEO / AEO
 
@@ -70,6 +96,12 @@ Goal: grow the business, so the site should rank for every service and nearby ar
 8. Core Web Vitals: already fast (static, self-hosted fonts, webp, no tracking)
 
 ## Open points (to confirm with Jadranka)
+
+- **Skype was shut down in May 2025** – the Canva site still says "WhatsApp oder Skype". Texts now say "Videoanruf (z. B. WhatsApp)"; confirm which platform she uses
+- Impressum: Kleinunternehmerin (§ 19 UStG) or USt-IdNr.; training/certificates
+- Studio accessibility (floor, lift, steps) for the Barrierefreiheit page
+- Blog posts are drafts – check tone, facts and the contraindication note (pregnancy, pacemaker, implants)
+- FormSubmit transfers data to the USA; an EU form service (e.g. Tally, Belgium) would be cleaner for GDPR
 
 - Title: "Klangtherapeutin" (Instagram) vs. "Musiktherapeutin" (Canva)
 - Session languages (DE / EN / SR?) – the EN FAQ currently says DE/EN/SR
