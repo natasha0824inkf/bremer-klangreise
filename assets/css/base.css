@@ -275,3 +275,11 @@ html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { anim
   .site-header .logo { font-size: 1.15rem; white-space: nowrap; }
   .header-actions { gap: 8px; }
 }
+
+/* ---------- Google Maps consent ---------- */
+.map-wrap { margin-top: 18px; border-radius: var(--radius); overflow: hidden; }
+.map-wrap iframe { display: block; width: 100%; border-radius: var(--radius); }
+.map-consent { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.map-note { font-size: .88rem; color: var(--muted); margin: 0 0 12px; }
+.map-consent-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.map-priv-link { font-size: .82rem; color: var(--muted); }

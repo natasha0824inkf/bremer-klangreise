@@ -8,7 +8,7 @@ from legal import UI, PRIVACY, IMPRINT, A11Y
 from blog import POSTS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "6"  # cache-busting for css/js
+V = "7"  # cache-busting for css/js
 
 THEMES = {
     "warm": {"name": "Warm", "desc": "Die vertrauten Canva-Farben (Rost, Pfirsich, Creme), aufgeräumt und schneller.", "hero": "split"},
@@ -88,7 +88,7 @@ def a11y_panel(u):
     toggles = "".join(f'''
       <div class="a11y-row"><span><strong>{e(u["a11y_" + k])}</strong><small>{e(u["a11y_" + k + "_d"])}</small></span>
         <button class="a11y-switch" type="button" role="switch" aria-checked="false" data-a11y="{k}" aria-label="{e(u["a11y_" + k])}"></button></div>'''
-                      for k in ("focus", "contrast", "gray", "read", "links", "motion"))
+                      for k in ("dark", "focus", "contrast", "gray", "read", "links", "motion"))
     sizes = "".join(f'<button type="button" class="a11y-size s-{s}" data-fs="{s}" aria-pressed="{str(s == "md").lower()}" title="{e(u[s])}" aria-label="{e(u[s])}">A</button>'
                     for s in ("sm", "md", "lg", "xl"))
     return f'''<div class="a11y">
@@ -104,7 +104,8 @@ def a11y_panel(u):
 
 
 A11Y_BOOT = ("<script>try{var s=JSON.parse(localStorage.getItem('bk-a11y')||'{}'),d=document.documentElement;"
-             "if(s.fs)d.setAttribute('data-fs',s.fs);['focus','contrast','gray','read','links','motion'].forEach(function(k){if(s[k])d.classList.add('a11y-'+k)})}catch(x){}</script>")
+             "if(s.fs)d.setAttribute('data-fs',s.fs);['focus','contrast','gray','read','links','motion'].forEach(function(k){if(s[k])d.classList.add('a11y-'+k)});"
+             "if(s.dark===true||(s.dark===undefined&&window.matchMedia('(prefers-color-scheme:dark)').matches))d.classList.add('a11y-dark')}catch(x){}</script>")
 
 
 def shell(theme, lang, path, alt, title, desc, body, extra_ld="", og_type="website", og_img="klangraum-bremen", preload=None, is_home=False):
@@ -297,7 +298,16 @@ def home_page(theme, lang):
     <h2>{e(t["contact_h"])}</h2>
     <p>{e(t["contact_text"])}</p>
     <dl>
-      <dt>{e(t["address_l"])}</dt><dd><address>{e(B["name"])}<br>{e(B["street"])}<br>{B["zip"]} {B["city"]}</address><a href="{B["maps"]}" target="_blank" rel="noopener">{e(t["route"])} →</a></dd>
+      <dt>{e(t["address_l"])}</dt><dd><address>{e(B["name"])}<br>{e(B["street"])}<br>{B["zip"]} {B["city"]}</address><a href="{B["maps"]}" target="_blank" rel="noopener">{e(t["route"])} →</a>
+      <div class="map-wrap" id="map-wrap">
+        <div class="map-consent" id="map-consent">
+          <p class="map-note">{e(t["map_note"])}</p>
+          <div class="map-consent-row">
+            <button class="btn small" id="map-load-btn" type="button">{e(t["map_load"])}</button>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="map-priv-link">{e(t["map_privacy"])} →</a>
+          </div>
+        </div>
+      </div></dd>
       <dt>{e(t["phone_l"])}</dt><dd><a href="tel:{B["phone"]}">{B["phone_display"]}</a><br><a href="{WA}" target="_blank" rel="noopener">{e(t["whatsapp"])} →</a></dd>
       <dt>{e(t["email_l"])}</dt><dd>{mail_link()}</dd>
       <dt>{e(t["social_l"])}</dt><dd><a href="{B["instagram"]}" target="_blank" rel="noopener">@bremer.klangreise</a></dd>

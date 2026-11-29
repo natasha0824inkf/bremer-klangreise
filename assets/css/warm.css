@@ -17,3 +17,8 @@
 .reviews h2 { color: #ffe3d8; }
 .reviews .quote figcaption { color: #ffd9cd; }
 @media (max-width: 900px) { .hero.split { grid-template-columns: 1fr; min-height: 0; } .hero.split .hero-media { padding-top: 32px; } }
+
+/* Dark mode palette */
+html.a11y-dark { --bg: #1b1109; --surface: #241510; --text: #f2e6d9; --muted: #c09080; --accent: #d4694e; --accent-2: #5a2c1e; --line: rgba(242,230,217,.11); color-scheme: dark; }
+html.a11y-dark .hero.split .hero-media { background: #2e1810; }
+html.a11y-dark .reviews { background: var(--accent); }

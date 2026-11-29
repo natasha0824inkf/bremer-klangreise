@@ -17,3 +17,6 @@ h1, h2, h3 { font-weight: 400; letter-spacing: .01em; }
 .affirm::after { background: rgba(23, 26, 43, .55); }
 .form-status { background: rgba(212,166,90,.15); }
 .contact-form input, .contact-form select, .contact-form textarea { background: var(--bg); }
+
+/* Abend is already dark; reinforce color-scheme for browser UI */
+:root { color-scheme: dark; }
