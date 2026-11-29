@@ -3,7 +3,7 @@
 
 BUSINESS = {
     "name": "Bremer Klangreise",
-    "person": "Jadranka Vujovic",
+    "person": "Jadranka Vujović",
     "street": "Schwachhauser Heerstraße 57",
     "zip": "28211",
     "city": "Bremen",
@@ -23,7 +23,7 @@ T = {
 "de": {
     "lang": "de", "locale": "de_DE",
     "title": "Klangschalen-Meditation & NLP Coaching in Bremen | Bremer Klangreise",
-    "description": "Klangreisen mit tibetischen Klangschalen und NLP Coaching in Bremen-Schwachhausen: Gruppenmeditation (max. 7 Personen), 1:1 Coaching, Online-Sitzungen und Angebote für Teams. Jadranka Vujovic.",
+    "description": "Klangreisen mit tibetischen Klangschalen und NLP Coaching in Bremen-Schwachhausen: Gruppenmeditation (max. 7 Personen), 1:1 Coaching, Online-Sitzungen und Angebote für Teams. Jadranka Vujović.",
     "nav": [("angebote", "Angebote"), ("ueber-mich", "Über mich"), ("ablauf", "Ablauf"), ("faq", "FAQ"), ("kontakt", "Kontakt")],
     "cta": "Termin anfragen",
     "other_lang": ("en/", "EN", "English"),
@@ -115,7 +115,7 @@ T = {
 "en": {
     "lang": "en", "locale": "en_GB",
     "title": "Singing Bowl Sound Bath & NLP Coaching in Bremen | Bremer Klangreise",
-    "description": "Sound journeys with Tibetan singing bowls and NLP coaching in Bremen, Germany: small-group meditation (max. 7), 1:1 coaching, online sessions and team workshops. Jadranka Vujovic.",
+    "description": "Sound journeys with Tibetan singing bowls and NLP coaching in Bremen, Germany: small-group meditation (max. 7), 1:1 coaching, online sessions and team workshops. Jadranka Vujović.",
     "nav": [("angebote", "Offers"), ("ueber-mich", "About"), ("ablauf", "How it works"), ("faq", "FAQ"), ("kontakt", "Contact")],
     "cta": "Book a session",
     "other_lang": ("../", "DE", "Deutsch"),

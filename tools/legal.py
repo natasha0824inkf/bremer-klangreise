@@ -43,7 +43,7 @@ UI = {
     },
 }
 
-ADDR = "Jadranka Vujovic<br>Bremer Klangreise<br>Schwachhauser Heerstraße 57<br>28211 Bremen<br>Deutschland"
+ADDR = "Jadranka Vujović<br>Bremer Klangreise<br>Schwachhauser Heerstraße 57<br>28211 Bremen<br>Deutschland"
 
 PRIVACY = {
 "de": {
@@ -166,10 +166,10 @@ IMPRINT = {
         ("Berufsbezeichnung", ["Klangtherapeutin und NLP Coach. <span class=\"todo\">Ausbildungen/Zertifikate mit Jadranka ergänzen.</span>",
                                "Die angebotenen Klangschalen-Anwendungen und Coachings dienen der Entspannung und persönlichen Entwicklung. Sie sind keine Heilbehandlung und ersetzen keine ärztliche, psychotherapeutische oder heilpraktische Behandlung."]),
         ("Umsatzsteuer", ["<span class=\"todo\">Platzhalter: Kleinunternehmerin gemäß § 19 UStG – oder Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG.</span>"]),
-        ("Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV", ["Jadranka Vujovic, Anschrift wie oben"]),
+        ("Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV", ["Jadranka Vujović, Anschrift wie oben"]),
         ("Verbraucherstreitbeilegung", ["Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG)."]),
         ("Haftung für Inhalte und Links", ["Die Inhalte dieser Website wurden mit Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität kann ich jedoch keine Gewähr übernehmen. Für die Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich; zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar."]),
-        ("Urheberrecht und Bildnachweis", ["Texte und eigene Fotos: Jadranka Vujovic. <span class=\"todo\">Stockfotos aus der Canva-Vorlage vor dem Livegang ersetzen oder Quelle angeben.</span>"]),
+        ("Urheberrecht und Bildnachweis", ["Texte und eigene Fotos: Jadranka Vujović. <span class=\"todo\">Stockfotos aus der Canva-Vorlage vor dem Livegang ersetzen oder Quelle angeben.</span>"]),
     ],
 },
 "en": {
@@ -180,10 +180,10 @@ IMPRINT = {
         ("Professional title", ["Sound therapist and NLP coach. <span class=\"todo\">Add training/certificates with Jadranka.</span>",
                                 "The singing bowl sessions and coaching offered support relaxation and personal development. They are not medical treatment and do not replace medical, psychotherapeutic or naturopathic treatment."]),
         ("VAT", ["<span class=\"todo\">Placeholder: small business under Section 19 UStG – or VAT ID under Section 27a UStG.</span>"]),
-        ("Responsible for content (Section 18(2) MStV)", ["Jadranka Vujovic, address as above"]),
+        ("Responsible for content (Section 18(2) MStV)", ["Jadranka Vujović, address as above"]),
         ("Consumer dispute resolution", ["I am neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board (Section 36 VSBG)."]),
         ("Liability for content and links", ["The content of this website was created with care, but I cannot guarantee that it is accurate, complete or up to date. Operators of linked external sites are solely responsible for their content; no legal violations were apparent when the links were set."]),
-        ("Copyright and image credits", ["Texts and own photos: Jadranka Vujovic. <span class=\"todo\">Replace or credit stock photos from the Canva template before go-live.</span>"]),
+        ("Copyright and image credits", ["Texts and own photos: Jadranka Vujović. <span class=\"todo\">Replace or credit stock photos from the Canva template before go-live.</span>"]),
     ],
 },
 }
