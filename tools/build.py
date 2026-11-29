@@ -217,7 +217,7 @@ def page(theme, lang):
 
 def picker():
     cards = "".join(f'''
-    <a class="card {k}" href="mocks/{k}/"><img src="assets/img/preview-{k}.jpg" alt="Vorschau {v["name"]}" loading="lazy">
+    <a class="card {k}" href="mocks/{k}/"><img src="assets/img/preview-{k}.jpg?v=2" alt="Vorschau {v["name"]}" loading="lazy">
       <span><strong>{v["name"]}</strong>{e(v["desc"])}</span></a>''' for k, v in THEMES.items())
     return f'''<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
