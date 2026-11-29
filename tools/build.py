@@ -104,8 +104,8 @@ def page(theme, lang):
 <meta property="og:url" content="{here}">
 <meta name="geo.region" content="DE-HB"><meta name="geo.placename" content="Bremen">
 <link rel="preload" href="{up}assets/img/klangraum-bremen.webp" as="image" type="image/webp">
-<link rel="stylesheet" href="{up}assets/css/base.css?v=2">
-<link rel="stylesheet" href="{up}assets/css/{theme}.css?v=2">
+<link rel="stylesheet" href="{up}assets/css/base.css?v=3">
+<link rel="stylesheet" href="{up}assets/css/{theme}.css?v=3">
 {jsonld(t, here)}
 </head>
 <body class="theme-{theme}">
@@ -209,7 +209,7 @@ def page(theme, lang):
   <p class="small">{e(t["footer_note"])}</p>
   <p class="small"><a href="{up}impressum.html">{e(t["imprint"])}</a> · <a href="{priv}">{e(t["privacy"])}</a> · <a href="{ol}">{oname}</a></p>
 </footer>
-<script src="{up}assets/js/main.js?v=2" defer></script>
+<script src="{up}assets/js/main.js?v=3" defer></script>
 </body>
 </html>
 '''
@@ -222,7 +222,7 @@ def picker():
     return f'''<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bremer Klangreise – Entwürfe</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="assets/css/picker.css?v=2"></head>
+<link rel="stylesheet" href="assets/css/picker.css?v=3"></head>
 <body><main>
 <h1>Bremer Klangreise <small>Website-Entwürfe</small></h1>
 <p>Drei Richtungen mit denselben Inhalten. Jede Variante gibt es auf Deutsch und Englisch (Umschalter oben rechts).</p>
@@ -240,8 +240,8 @@ def legal(kind):
             if kind == "impressum" else
             '''<p class="todo">Platzhalter – Datenschutzerklärung wird vor dem Livegang erstellt (Hosting: GitHub Pages; Kontaktformular: FormSubmit; keine Cookies, kein Tracking, Schriften lokal eingebunden).</p>''')
     return f'''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} – Bremer Klangreise</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/css/picker.css?v=2"></head>
-<body><main><p><a href="index.html">← zurück</a></p><h1>{title}</h1>{body}</main><script src="assets/js/main.js?v=2" defer></script></body></html>
+<title>{title} – Bremer Klangreise</title><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/css/picker.css?v=3"></head>
+<body><main><p><a href="index.html">← zurück</a></p><h1>{title}</h1>{body}</main><script src="assets/js/main.js?v=3" defer></script></body></html>
 '''
 
 

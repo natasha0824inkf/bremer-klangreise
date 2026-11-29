@@ -75,5 +75,5 @@ Goal: grow the business, so the site should rank for every service and nearby ar
 - Session languages (DE / EN / SR?) – the EN FAQ currently says DE/EN/SR
 - "Eine Stunde Klangreise" timeline (step texts and durations) is a draft – check it matches her sessions
 - Impressum details (Kleinunternehmer? USt-IdNr.)
-- Own photos for offers (several current images are stock photos from the Canva template)
+- Own photos: the portrait is a low-res crop (537px) – ask for the original. The beach photo (`jadranka-meer`) is unconfirmed. Offer images are Canva stock
 - Domain, e.g. `bremer-klangreise.de`

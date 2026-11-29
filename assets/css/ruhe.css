@@ -17,7 +17,6 @@ h2 { font-size: clamp(2.2rem, 4.5vw, 3.3rem); }
 .hero-media.wide { max-width: var(--max); margin: 56px auto 0; padding: 0 var(--gutter); }
 .hero-media.wide img { width: 100%; aspect-ratio: 21/9; object-fit: cover; border-radius: var(--radius); }
 .btn { border-radius: 2px; letter-spacing: .04em; }
-.portrait img { border-radius: var(--radius); }
 .affirm::after { background: rgba(40, 55, 45, .35); }
 .contact-form { border: 0; }
 .quote blockquote { font-style: italic; }
