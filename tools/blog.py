@@ -107,7 +107,7 @@ POSTS = [
     "de": {
         "slug": "nlp-coaching-einfach-erklaert",
         "title": "NLP Coaching einfach erklärt – was in einer Sitzung passiert",
-        "desc": "Was ist NLP Coaching und wie läuft eine Sitzung ab? Eine einfache Erklärung von NLP Coach Jadranka Vujovic aus Bremen – vor Ort oder online.",
+        "desc": "Was ist NLP Coaching und wie läuft eine Sitzung ab? Eine einfache Erklärung von NLP Coach Jadranka Vujović aus Bremen – vor Ort oder online.",
         "lead": "NLP klingt technisch – dabei geht es um etwas sehr Menschliches: wie wir denken, fühlen und handeln, und wie wir das verändern können, wenn es uns nicht mehr guttut.",
         "body": [
             ("h2", "Was bedeutet NLP?"),
@@ -129,7 +129,7 @@ POSTS = [
     "en": {
         "slug": "nlp-coaching-explained",
         "title": "NLP coaching explained simply – what happens in a session",
-        "desc": "What is NLP coaching and how does a session work? A simple explanation by NLP coach Jadranka Vujovic in Bremen – in person or online.",
+        "desc": "What is NLP coaching and how does a session work? A simple explanation by NLP coach Jadranka Vujović in Bremen – in person or online.",
         "lead": "NLP sounds technical – but it's about something very human: how we think, feel and act, and how we can change that when it no longer serves us.",
         "body": [
             ("h2", "What does NLP mean?"),

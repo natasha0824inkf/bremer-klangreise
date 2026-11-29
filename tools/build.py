@@ -258,7 +258,7 @@ def home_page(theme, lang):
 </section>
 
 <section class="about" id="ueber-mich">
-  <div class="about-media">{pic("jadranka-portrait", "Jadranka Vujovic, Klangtherapeutin und NLP Coach in Bremen" if lang == "de" else "Jadranka Vujovic, sound therapist and NLP coach in Bremen", up, "portrait", sizes="(min-width: 900px) 40vw, 100vw")}</div>
+  <div class="about-media">{pic("jadranka-portrait", "Jadranka Vujović, Klangtherapeutin und NLP Coach in Bremen" if lang == "de" else "Jadranka Vujović, sound therapist and NLP coach in Bremen", up, "portrait", sizes="(min-width: 900px) 40vw, 100vw")}</div>
   <div class="about-text">
     <h2>{e(t["about_h"])}</h2>
     <p class="hi">{e(t["about_hi"])}</p>
