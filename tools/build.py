@@ -172,7 +172,7 @@ def shell(theme, lang, path, alt, title, desc, body, extra_ld="", og_type="websi
   <p>{e(B["street"])} · {B["zip"]} {B["city"]} · <a href="tel:{B["phone"]}">{B["phone_display"]}</a></p>
   <p class="small">{e(t["footer_note"])}</p>
   <nav class="small footer-links" aria-label="{"Rechtliches" if lang == "de" else "Legal"}"><a href="{link("blog")}">{e(u["blog"])}</a> · <a href="{link("imprint")}">{e(u["imprint"])}</a> · <a href="{link("privacy")}">{e(u["privacy"])}</a> · <a href="{link("a11y")}">{e(u["a11y"])}</a> · <a href="{other_href}" lang="{ol}">{oname}</a></nav>
-  <p class="small built-by">Built by <a href="https://github.com/natasha0824inkf" target="_blank" rel="noopener">natasha0824inkf</a></p>
+  <p class="small built-by">{"Entwickelt von" if lang == "de" else "Built by"} <a href="https://github.com/natasha0824inkf" target="_blank" rel="noopener">natasha0824inkf</a></p>
 </footer>
 <script src="{up}assets/js/main.js?v={V}" defer></script>
 </body>
